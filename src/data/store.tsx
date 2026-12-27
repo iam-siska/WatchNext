@@ -4,13 +4,9 @@ import { posterPalette } from '../styles/tokens';
 import { deletePoster } from './poster';
 import { NewWatchItem, WatchItem } from './types';
 
-const KEY = 'nanti-nonton:items';
+const KEY = 'watchnext:items';
 
-const SEED: WatchItem[] = [
-  { id: '1', title: 'Spirited Away', kind: 'Film', duration: 'medium', mood: 'Santai', platform: 'Netflix', note: 'Tonton bareng keluarga akhir pekan', synopsis: '', watched: false, colors: posterPalette[0] },
-  { id: '2', title: 'Severance', kind: 'Serial', duration: 'marathon', mood: 'Tegang', platform: 'Lainnya', note: '', synopsis: '', watched: false, colors: posterPalette[1] },
-  { id: '3', title: 'Past Lives', kind: 'Film', duration: 'short', mood: 'Haru', platform: 'Prime', note: '', synopsis: '', watched: false, colors: posterPalette[2] },
-];
+const SEED: WatchItem[] = [];
 
 interface Store {
   items: WatchItem[];

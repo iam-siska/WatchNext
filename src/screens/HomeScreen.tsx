@@ -4,7 +4,7 @@ import { FlatList, Pressable, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import Chip from '../components/Chip';
 import Poster from '../components/Poster';
-import WatchCard from '../components/Watchcard';
+import WatchCard from '../components/WatchCard';
 import { DURATIONS, Duration } from '../data/types';
 import { useWatchlist } from '../data/store';
 import { common } from '../styles/common';
